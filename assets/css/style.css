@@ -1,0 +1,8 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff8f1;color:#2b1a10}
+.site-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:14px 18px;background:#3b2314;color:#fff}
+.site-header a{color:#fff;text-decoration:none;margin-right:14px}.brand{font-weight:700;font-size:20px}
+main{max-width:1000px;margin:0 auto;padding:20px}.hero{text-align:center;padding:36px 16px;background:#efe0d1;border-radius:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:#fff;border:1px solid #e5d5c3;border-radius:12px;padding:16px}
+.price{font-weight:700}.btn{display:inline-block;background:#3b2314;color:#fff;padding:10px 16px;border-radius:999px;text-decoration:none;border:0}
+.btn-alt{background:#8a5a33}.order-form{display:grid;gap:12px;max-width:520px}.order-form input,.order-form select,.order-form textarea{width:100%;padding:10px;border:1px solid #ccc;border-radius:8px}
+.site-footer{text-align:center;padding:24px;color:#6b4a33}@media(max-width:640px){.site-header nav{margin-top:8px}.hero{padding:24px 12px}}
